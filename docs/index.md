@@ -37,6 +37,7 @@ Bu site, el notlarınızda geçen **konjonktür**, **toplam talep–arz**, **IS�
 | [5. AD–AS grafik](/05-ad-as-grafik-analizi) | Kaymalar, kesişimler, fazlar |
 | [6. Konjonktür](/06-konjonktur-carpan-hizlandiran) | Çarpan & hızlandıran matematiği |
 | [7. Sınav](/07-ozet-sinav-stratejisi) | “Baba” soru taslakları |
+| [8. Örnek sınav](/08-ornek-sinav-formullu) | Formüllü sorular, **Çözümü göster** düğmesi |
 
 ::: tip ÖNEMLİ (PDF / Baskı)
 **PDF:** Tarayıcıda herhangi bir sayfayı **Yazdır → PDF olarak kaydet** ile dışa aktarabilirsiniz. Çok sayfalı çıktı için `npm run docs:build` sonrası `npm run docs:preview` ile siteyi açıp yazdırın.

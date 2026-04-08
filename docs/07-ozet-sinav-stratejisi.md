@@ -92,4 +92,4 @@ Maliyet şoku SRAS’ı yukarı kaydırır; aynı AD’de $y$ düşer, $P$ yüks
 
 ---
 
-**Önceki:** [← Konjonktür](/06-konjonktur-carpan-hizlandiran) · **Ana sayfa:** [Karşılama](/)
+**Önceki:** [← Konjonktür](/06-konjonktur-carpan-hizlandiran) · **Sonraki:** [Örnek sınav (formül + gizli çözüm)](/08-ornek-sinav-formullu) · **Ana sayfa:** [Karşılama](/)

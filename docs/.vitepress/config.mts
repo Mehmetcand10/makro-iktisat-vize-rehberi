@@ -31,6 +31,7 @@ export default defineConfig({
           { text: '5. AD–AS Grafik Analizi', link: '/05-ad-as-grafik-analizi' },
           { text: '6. Konjonktür: Çarpan & Hızlandıran', link: '/06-konjonktur-carpan-hizlandiran' },
           { text: '7. Özet & Sınav Stratejisi', link: '/07-ozet-sinav-stratejisi' },
+          { text: '8. Örnek sınav (formül + gizli çözüm)', link: '/08-ornek-sinav-formullu' },
         ],
       },
     ],
